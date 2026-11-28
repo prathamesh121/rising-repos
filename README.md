@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | Rust | 14,108 |
-| 2 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | JavaScript | 7,205 |
-| 3 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 6,318 |
-| 4 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 4,663 |
-| 5 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Rust | 3,380 |
-| 6 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Python | 3,209 |
-| 7 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 2,879 |
-| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 2,758 |
-| 9 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 2,516 |
-| 10 | [os6/nospeaker](https://github.com/os6/nospeaker) | Swift | 2,014 |
+| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | Rust | 14,152 |
+| 2 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | JavaScript | 7,283 |
+| 3 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 6,771 |
+| 4 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 4,691 |
+| 5 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Rust | 3,382 |
+| 6 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Python | 3,252 |
+| 7 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 2,937 |
+| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 2,903 |
+| 9 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 2,582 |
+| 10 | [os6/nospeaker](https://github.com/os6/nospeaker) | Swift | 2,018 |
 
 [Full report](data/2026/11/2026-11-28.md)
