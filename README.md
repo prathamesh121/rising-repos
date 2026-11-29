@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | Rust | 14,342 |
-| 2 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 8,920 |
-| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 3,586 |
-| 4 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Python | 3,501 |
-| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 3,434 |
+| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | Rust | 14,381 |
+| 2 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 9,270 |
+| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Python | 3,678 |
+| 4 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Python | 3,531 |
+| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 3,514 |
 | 6 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Rust | 3,402 |
-| 7 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 3,189 |
-| 8 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | JavaScript | 2,236 |
-| 9 | [os6/nospeaker](https://github.com/os6/nospeaker) | Swift | 2,044 |
-| 10 | [crhywun/g1-acq](https://github.com/crhywun/g1-acq) | JavaScript | 1,901 |
+| 7 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 3,254 |
+| 8 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | JavaScript | 2,296 |
+| 9 | [os6/nospeaker](https://github.com/os6/nospeaker) | Swift | 2,051 |
+| 10 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Python | 1,910 |
 
 [Full report](data/2026/11/2026-11-29.md)
