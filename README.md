@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-11-28)
+## Today (2026-11-29)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | Rust | 14,152 |
-| 2 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | JavaScript | 7,283 |
-| 3 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 6,771 |
-| 4 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 4,691 |
-| 5 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Rust | 3,382 |
-| 6 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Python | 3,252 |
-| 7 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 2,937 |
-| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 2,903 |
-| 9 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 2,582 |
-| 10 | [os6/nospeaker](https://github.com/os6/nospeaker) | Swift | 2,018 |
+| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | Rust | 14,342 |
+| 2 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 8,920 |
+| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 3,586 |
+| 4 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Python | 3,501 |
+| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 3,434 |
+| 6 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Rust | 3,402 |
+| 7 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 3,189 |
+| 8 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | JavaScript | 2,236 |
+| 9 | [os6/nospeaker](https://github.com/os6/nospeaker) | Swift | 2,044 |
+| 10 | [crhywun/g1-acq](https://github.com/crhywun/g1-acq) | JavaScript | 1,901 |
 
-[Full report](data/2026/11/2026-11-28.md)
+[Full report](data/2026/11/2026-11-29.md)
