@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-01)
+## Today (2026-12-02)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Rust | 11,080 |
-| 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 4,353 |
-| 3 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 4,301 |
-| 4 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 4,279 |
-| 5 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Python | 3,395 |
-| 6 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Rust | 3,391 |
-| 7 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | Rust | 2,354 |
-| 8 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | C# | 2,148 |
-| 9 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Python | 2,127 |
-| 10 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Haskell | 2,048 |
+| 1 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 4,744 |
+| 2 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | Rust | 4,708 |
+| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 4,669 |
+| 4 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 4,564 |
+| 5 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Python | 3,841 |
+| 6 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | Rust | 2,992 |
+| 7 | [sol1560/Captae](https://github.com/sol1560/Captae) | Rust | 1,727 |
+| 8 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Python | 1,699 |
+| 9 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 1,642 |
+| 10 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Rust | 1,603 |
 
-[Full report](data/2026/12/2026-12-01.md)
+[Full report](data/2026/12/2026-12-02.md)
