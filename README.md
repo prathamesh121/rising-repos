@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-02)
+## Today (2026-12-03)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | TypeScript | 4,744 |
-| 2 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | Rust | 4,708 |
-| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Assembly | 4,669 |
-| 4 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | Swift | 4,564 |
-| 5 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Python | 3,841 |
-| 6 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | Rust | 2,992 |
-| 7 | [sol1560/Captae](https://github.com/sol1560/Captae) | Rust | 1,727 |
-| 8 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Python | 1,699 |
-| 9 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 1,642 |
-| 10 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Rust | 1,603 |
+| 1 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | Rust | 5,770 |
+| 2 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Python | 4,157 |
+| 3 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | Rust | 3,289 |
+| 4 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 1,833 |
+| 5 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Rust | 1,802 |
+| 6 | [sol1560/Captae](https://github.com/sol1560/Captae) | Rust | 1,784 |
+| 7 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | Rust | 1,580 |
+| 8 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | 1,507 |
+| 9 | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) | Rust | 1,284 |
+| 10 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | TypeScript | 1,159 |
 
-[Full report](data/2026/12/2026-12-02.md)
+[Full report](data/2026/12/2026-12-03.md)
