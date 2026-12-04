@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-03)
+## Today (2026-12-04)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | Rust | 6,201 |
-| 2 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Python | 4,308 |
-| 3 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | 4,144 |
-| 4 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | Rust | 3,378 |
-| 5 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 2,031 |
-| 6 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 2,008 |
-| 7 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Rust | 1,855 |
-| 8 | [sol1560/Captae](https://github.com/sol1560/Captae) | Rust | 1,826 |
-| 9 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | Rust | 1,787 |
-| 10 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | TypeScript | 1,160 |
+| 1 | [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | Rust | 6,399 |
+| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | 5,796 |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 2,436 |
+| 4 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 2,107 |
+| 5 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | Rust | 1,918 |
+| 6 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | GLSL | 1,165 |
+| 7 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | TypeScript | 1,160 |
+| 8 | [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) | C | 1,157 |
+| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | 1,121 |
+| 10 | [eikkapine/jaxe](https://github.com/eikkapine/jaxe) | Rust | 1,112 |
 
-[Full report](data/2026/12/2026-12-03.md)
+[Full report](data/2026/12/2026-12-04.md)
