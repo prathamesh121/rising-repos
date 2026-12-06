@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-05)
+## Today (2026-12-06)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | 9,677 |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 3,694 |
-| 3 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | 2,533 |
-| 4 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | Rust | 2,219 |
-| 5 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,635 |
-| 6 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | HLSL | 1,618 |
-| 7 | [openai/mcpfs](https://github.com/openai/mcpfs) | Rust | 1,554 |
-| 8 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Rust | 1,262 |
-| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | 1,254 |
-| 10 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | C | 1,163 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | 11,025 |
+| 2 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | HLSL | 5,089 |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 4,314 |
+| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | Rust | 2,446 |
+| 5 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,706 |
+| 6 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | - | 1,577 |
+| 7 | [ibelick/skills](https://github.com/ibelick/skills) | Markdown | 1,541 |
+| 8 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | 1,288 |
+| 9 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | Go | 1,269 |
+| 10 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | C | 1,209 |
 
-[Full report](data/2026/12/2026-12-05.md)
+[Full report](data/2026/12/2026-12-06.md)
