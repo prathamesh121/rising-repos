@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Rust | 12,721 |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 9,310 |
-| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 5,073 |
-| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | Rust | 2,982 |
-| 5 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 2,372 |
-| 6 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,814 |
-| 7 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 1,504 |
-| 8 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 1,468 |
-| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | 1,352 |
-| 10 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | Python | 1,323 |
+| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Rust | 13,034 |
+| 2 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 9,828 |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 5,205 |
+| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | Rust | 3,047 |
+| 5 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 2,767 |
+| 6 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 1,855 |
+| 7 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,830 |
+| 8 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 1,585 |
+| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | 1,360 |
+| 10 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | Python | 1,337 |
 
 [Full report](data/2026/12/2026-12-08.md)
