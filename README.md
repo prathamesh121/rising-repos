@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-08)
+## Today (2026-12-09)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Rust | 13,890 |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 11,857 |
-| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 5,720 |
-| 4 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 3,539 |
-| 5 | [openai/mcpfs](https://github.com/openai/mcpfs) | Rust | 3,270 |
-| 6 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 2,341 |
-| 7 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 1,926 |
-| 8 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,872 |
-| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | 1,412 |
-| 10 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | Lean | 1,398 |
+| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Rust | 14,076 |
+| 2 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 12,236 |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 5,818 |
+| 4 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 3,615 |
+| 5 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 2,408 |
+| 6 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 1,982 |
+| 7 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,877 |
+| 8 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | Lean | 1,416 |
+| 9 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | 1,340 |
+| 10 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | PowerShell | 1,300 |
 
-[Full report](data/2026/12/2026-12-08.md)
+[Full report](data/2026/12/2026-12-09.md)
