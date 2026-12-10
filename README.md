@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-09)
+## Today (2026-12-10)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Rust | 15,447 |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 13,774 |
-| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | 6,415 |
-| 4 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 4,459 |
-| 5 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | 3,200 |
-| 6 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 2,619 |
-| 7 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Python | 2,380 |
-| 8 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 2,229 |
-| 9 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | 1,917 |
-| 10 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | 1,750 |
+| 1 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 14,226 |
+| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 4,767 |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | 3,703 |
+| 4 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 2,659 |
+| 5 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Python | 2,395 |
+| 6 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 2,265 |
+| 7 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | 1,840 |
+| 8 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Rust | 1,617 |
+| 9 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 1,588 |
+| 10 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | Swift | 1,561 |
 
-[Full report](data/2026/12/2026-12-09.md)
+[Full report](data/2026/12/2026-12-10.md)
