@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-10)
+## Today (2026-12-11)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 15,508 |
-| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 5,730 |
-| 3 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 4,493 |
-| 4 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | 4,182 |
-| 5 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 2,952 |
-| 6 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Python | 2,919 |
-| 7 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 2,841 |
-| 8 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | 2,385 |
-| 9 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | 2,110 |
-| 10 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Rust | 1,847 |
+| 1 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | 16,049 |
+| 2 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 7,901 |
+| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 6,202 |
+| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 4,800 |
+| 5 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | 4,343 |
+| 6 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 3,399 |
+| 7 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Python | 3,372 |
+| 8 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | HLSL | 3,282 |
+| 9 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | 2,992 |
+| 10 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | 2,601 |
 
-[Full report](data/2026/12/2026-12-10.md)
+[Full report](data/2026/12/2026-12-11.md)
