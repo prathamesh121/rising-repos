@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-13)
+## Today (2026-12-15)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 10,510 |
-| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | 6,646 |
-| 3 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | HLSL | 6,366 |
-| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 5,933 |
-| 5 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | 4,470 |
-| 6 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 3,680 |
-| 7 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | - | 2,984 |
-| 8 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | 2,973 |
-| 9 | [anshpay/simbox](https://github.com/anshpay/simbox) | Python | 2,949 |
-| 10 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | 2,709 |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 13,435 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 6,787 |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | 4,605 |
+| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 3,926 |
+| 5 | [anshpay/simbox](https://github.com/anshpay/simbox) | Python | 3,380 |
+| 6 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | 3,376 |
+| 7 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | - | 3,297 |
+| 8 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 2,891 |
+| 9 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 2,520 |
+| 10 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 1,940 |
 
-[Full report](data/2026/12/2026-12-13.md)
+[Full report](data/2026/12/2026-12-15.md)
