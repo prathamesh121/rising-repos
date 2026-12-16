@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 13,994 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,008 |
-| 3 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 6,818 |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 3,988 |
-| 5 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | 3,443 |
-| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 2,968 |
-| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 2,713 |
-| 8 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,083 |
-| 9 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 1,963 |
-| 10 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | 1,896 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 18,064 |
+| 2 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 14,730 |
+| 3 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,158 |
+| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 4,045 |
+| 5 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | 3,536 |
+| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 3,041 |
+| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 2,932 |
+| 8 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 2,811 |
+| 9 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,261 |
+| 10 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,099 |
 
 [Full report](data/2026/12/2026-12-16.md)
