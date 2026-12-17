@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-16)
+## Today (2026-12-17)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 18,064 |
-| 2 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | 14,730 |
-| 3 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,158 |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | 4,045 |
-| 5 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | 3,536 |
-| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 3,041 |
-| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 2,932 |
-| 8 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 2,811 |
-| 9 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,261 |
-| 10 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,099 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 22,717 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,230 |
+| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 4,071 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 3,673 |
+| 5 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 3,086 |
+| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,310 |
+| 7 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,247 |
+| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,157 |
+| 9 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | 1,978 |
+| 10 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 1,770 |
 
-[Full report](data/2026/12/2026-12-16.md)
+[Full report](data/2026/12/2026-12-17.md)
