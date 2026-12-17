@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 22,717 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,230 |
-| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 4,071 |
-| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 3,673 |
-| 5 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 3,086 |
-| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,310 |
-| 7 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,247 |
-| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,157 |
-| 9 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | 1,978 |
-| 10 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 1,770 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 24,432 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,338 |
+| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 4,491 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 3,716 |
+| 5 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 3,117 |
+| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,350 |
+| 7 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,281 |
+| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,184 |
+| 9 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 2,038 |
+| 10 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | 1,993 |
 
 [Full report](data/2026/12/2026-12-17.md)
