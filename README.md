@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-17)
+## Today (2026-12-18)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 24,432 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | 7,338 |
-| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 4,491 |
-| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 3,716 |
-| 5 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | 3,117 |
-| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,350 |
-| 7 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,281 |
-| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,184 |
-| 9 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 2,038 |
-| 10 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | 1,993 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 28,218 |
+| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 5,263 |
+| 3 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 4,516 |
+| 4 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 2,627 |
+| 5 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,424 |
+| 6 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,333 |
+| 7 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,244 |
+| 8 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 1,898 |
+| 9 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 1,891 |
+| 10 | [huami1314/Facet](https://github.com/huami1314/Facet) | Swift | 1,305 |
 
-[Full report](data/2026/12/2026-12-17.md)
+[Full report](data/2026/12/2026-12-18.md)
