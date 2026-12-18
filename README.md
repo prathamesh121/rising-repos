@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 28,218 |
-| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 5,263 |
-| 3 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 4,516 |
-| 4 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 2,627 |
-| 5 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,424 |
-| 6 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,333 |
-| 7 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,244 |
-| 8 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 1,898 |
-| 9 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 1,891 |
-| 10 | [huami1314/Facet](https://github.com/huami1314/Facet) | Swift | 1,305 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 30,225 |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 5,645 |
+| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 5,614 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | 4,621 |
+| 5 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 3,186 |
+| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | - | 2,471 |
+| 7 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | 2,354 |
+| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | 2,282 |
+| 9 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 2,103 |
+| 10 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,017 |
 
 [Full report](data/2026/12/2026-12-18.md)
