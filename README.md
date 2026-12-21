@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 38,318 |
-| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 29,082 |
-| 3 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 19,174 |
-| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 9,325 |
-| 5 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 7,010 |
-| 6 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 6,155 |
-| 7 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 4,923 |
-| 8 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 2,787 |
-| 9 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 2,548 |
-| 10 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,498 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 38,479 |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 29,607 |
+| 3 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 19,445 |
+| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 9,480 |
+| 5 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | 7,054 |
+| 6 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 6,221 |
+| 7 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 4,966 |
+| 8 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 2,809 |
+| 9 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 2,589 |
+| 10 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,502 |
 
 [Full report](data/2026/12/2026-12-21.md)
