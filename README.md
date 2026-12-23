@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-22)
+## Today (2026-12-23)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 40,098 |
-| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 31,429 |
-| 3 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 21,870 |
-| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,528 |
-| 5 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 6,780 |
-| 6 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 5,384 |
-| 7 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,278 |
-| 8 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,032 |
-| 9 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,621 |
-| 10 | [21ar/open-ui](https://github.com/21ar/open-ui) | Swift | 2,582 |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 31,998 |
+| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 22,960 |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,830 |
+| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,466 |
+| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,323 |
+| 6 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 3,184 |
+| 7 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,670 |
+| 8 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,494 |
+| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,238 |
+| 10 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,070 |
 
-[Full report](data/2026/12/2026-12-22.md)
+[Full report](data/2026/12/2026-12-23.md)
