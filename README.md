@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 31,998 |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 22,960 |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,830 |
-| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,466 |
-| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,323 |
-| 6 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 3,184 |
-| 7 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,670 |
-| 8 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,494 |
-| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,238 |
-| 10 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,070 |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 32,240 |
+| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 23,300 |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,945 |
+| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,512 |
+| 5 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 3,415 |
+| 6 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,402 |
+| 7 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,697 |
+| 8 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,527 |
+| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,239 |
+| 10 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,078 |
 
 [Full report](data/2026/12/2026-12-23.md)
