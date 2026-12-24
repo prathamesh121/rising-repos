@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-23)
+## Today (2026-12-24)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 32,240 |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 23,300 |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,945 |
-| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,512 |
-| 5 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 3,415 |
-| 6 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,402 |
-| 7 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,697 |
-| 8 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,527 |
-| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,239 |
-| 10 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,078 |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 32,854 |
+| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 24,009 |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 11,223 |
+| 4 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,110 |
+| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,788 |
+| 6 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,540 |
+| 7 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,523 |
+| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,142 |
+| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 1,929 |
+| 10 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | - | 1,821 |
 
-[Full report](data/2026/12/2026-12-23.md)
+[Full report](data/2026/12/2026-12-24.md)
