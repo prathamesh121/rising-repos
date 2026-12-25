@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 24,506 |
-| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,433 |
-| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,987 |
-| 4 | [yetone/alma](https://github.com/yetone/alma) | Go | 3,490 |
-| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,827 |
-| 6 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,531 |
-| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | - | 2,337 |
-| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,171 |
-| 9 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,804 |
-| 10 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,570 |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 24,638 |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 4,559 |
+| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,536 |
+| 4 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 4,042 |
+| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,871 |
+| 6 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,532 |
+| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | - | 2,475 |
+| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,178 |
+| 9 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,806 |
+| 10 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,585 |
 
 [Full report](data/2026/12/2026-12-25.md)
