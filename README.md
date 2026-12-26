@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-25)
+## Today (2026-12-26)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 24,638 |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 4,559 |
-| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,536 |
-| 4 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 4,042 |
-| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,871 |
-| 6 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,532 |
-| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | - | 2,475 |
-| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,178 |
-| 9 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,806 |
-| 10 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,585 |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | - | 24,929 |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 5,739 |
+| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,804 |
+| 4 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 4,524 |
+| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 3,000 |
+| 6 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,194 |
+| 7 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,811 |
+| 8 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,684 |
+| 9 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,586 |
+| 10 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 1,416 |
 
-[Full report](data/2026/12/2026-12-25.md)
+[Full report](data/2026/12/2026-12-26.md)
