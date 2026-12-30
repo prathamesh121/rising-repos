@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-27)
+## Today (2026-12-30)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 8,511 |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 6,811 |
-| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 5,419 |
-| 4 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 4,406 |
-| 5 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 3,176 |
-| 6 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | - | 2,906 |
-| 7 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | - | 2,559 |
-| 8 | [jualatikah/rob](https://github.com/jualatikah/rob) | CSS | 2,376 |
-| 9 | [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | - | 2,029 |
-| 10 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | 1,640 |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 12,768 |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,200 |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 7,330 |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,231 |
+| 5 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | JavaScript | 3,273 |
+| 6 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | 3,165 |
+| 7 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 2,935 |
+| 8 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 2,257 |
+| 9 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,132 |
+| 10 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,111 |
 
-[Full report](data/2026/12/2026-12-27.md)
+[Full report](data/2026/12/2026-12-30.md)
