@@ -11,19 +11,19 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Today (2026-12-31)
+## Today (2027-01-01)
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 14,125 |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,463 |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 8,348 |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,834 |
-| 5 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 4,295 |
-| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 4,178 |
-| 7 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 3,599 |
-| 8 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,210 |
-| 9 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 2,901 |
-| 10 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,249 |
+| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 9,077 |
+| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 6,343 |
+| 3 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 5,287 |
+| 4 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 5,194 |
+| 5 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 5,189 |
+| 6 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,625 |
+| 7 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 3,135 |
+| 8 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Python | 2,466 |
+| 9 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,329 |
+| 10 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | JavaScript | 2,304 |
 
-[Full report](data/2026/12/2026-12-31.md)
+[Full report](data/2027/01/2027-01-01.md)
