@@ -15,15 +15,15 @@ node scripts/update.mjs
 
 | # | Repo | Language | Stars |
 |---|---|---|---|
-| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 5,891 |
-| 2 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 5,798 |
-| 3 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 5,712 |
-| 4 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,792 |
-| 5 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 3,170 |
-| 6 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | JavaScript | 2,919 |
-| 7 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Python | 2,863 |
-| 8 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | - | 2,443 |
-| 9 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,185 |
-| 10 | [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | HTML | 1,832 |
+| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 6,124 |
+| 2 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 5,971 |
+| 3 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 5,969 |
+| 4 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,869 |
+| 5 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | JavaScript | 3,251 |
+| 6 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 3,179 |
+| 7 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Python | 2,980 |
+| 8 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | - | 2,649 |
+| 9 | [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | HTML | 2,242 |
+| 10 | [chayanforyou/OpenScanner](https://github.com/chayanforyou/OpenScanner) | Kotlin | 2,218 |
 
 [Full report](data/2027/01/2027-01-02.md)
